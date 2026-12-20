@@ -295,6 +295,16 @@ window.DATA = {
   "publications": [
     {
       "state": "published",
+      "year": "2026",
+      "type": { "es": "Capítulo", "en": "Chapter" },
+      "title": "Polarimetría de Stokes basada en modulación electrónica mediante retardadores de cristal líquido",
+      "authors": "Betancourt-Guadarrama E. F., Parra-Escamilla G. A., Cervantes-L J., González-Ochoa H. O., Almaguer-Gómez C., Serrano-García D.",
+      "venue": "Avances Científicos y Tecnológicos en México III, Tomo IV, pp. 333–337, Temacilli Editorial / Centro de Investigaciones en Óptica",
+      "doi": "",
+      "isbn": "978-607-8821-69-3"
+    },
+    {
+      "state": "published",
       "year": "2025",
       "type": { "es": "Artículo", "en": "Article" },
       "title": "Astronomical Observation in Mexico Transitioning from the Visible to the Invisible: A Brief Historical Overview",
