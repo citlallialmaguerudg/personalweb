@@ -190,6 +190,13 @@ window.DATA = {
       },
       {
         "org": "SEP (PRODEP)",
+        "es": "Reconocimiento a Perfil Deseable (vigencia 2026–2029)",
+        "en": "Desirable Profile Recognition (valid 2026–2029)",
+        "years": "2026",
+        "place": { "es": "México", "en": "Mexico" }
+      },
+      {
+        "org": "SEP (PRODEP)",
         "es": "Reconocimiento a Perfil Deseable y Apoyo",
         "en": "Desirable Profile Recognition & Grant (PRODEP)",
         "years": "2020",
