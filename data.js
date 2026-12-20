@@ -666,6 +666,11 @@ window.DATA = {
     ],
     "review": [
       {
+        "org": "Theoretical and Applied Climatology (Springer Nature)",
+        "detail": { "es": "Revisora (arbitraje) de un manuscrito para la revista", "en": "Peer reviewer of one manuscript for the journal" },
+        "years": "2026"
+      },
+      {
         "org": "Comité de Titulación · Ing. Fotónica, CUCEI–UDG",
         "detail": { "es": "Dictaminadora de proyectos modulares de titulación (ciclos 2025A y 2025B)", "en": "Reviewer of modular graduation projects (2025A and 2025B terms)" },
         "years": "2025"
