@@ -22,8 +22,8 @@ window.DATA = {
       "en": "Zapopan, Jalisco · Mexico"
     },
     "sni": {
-      "es": "SNII · Candidata (SECIHTI) 2019–2023 · Perfil Deseable PRODEP",
-      "en": "National Researcher System · Candidate (SECIHTI) 2019–2023 · PRODEP Desirable Profile"
+      "es": "SNII · Investigadora Nacional Nivel I (SECIHTI) 2027–2031 · Perfil Deseable PRODEP 2026–2029",
+      "en": "National Researcher System · Level I (SECIHTI) 2027–2031 · PRODEP Desirable Profile 2026–2029"
     },
     "tagline": {
       "es": "Doctora en Fotónica y Tecnologías del Láser. Diseño y valido elementos ópticos avanzados —máscaras de fase codificada (cúbica, trefoil, Jacobi–Fourier)— para corregir errores refractivos complejos como presbicia, astigmatismo y queratocono. Colaboro en ciencias atmosféricas y cambio climático, y fundé el Club de Ciencia y Tecnología Tlakakini para acercar la ciencia a las niñas y niños.",
@@ -183,6 +183,20 @@ window.DATA = {
     "distinctions": [
       {
         "org": "SECIHTI",
+        "es": "SNII · Investigadora Nacional Nivel I (vigencia 2027–2031)",
+        "en": "National Researcher System · Level I (valid 2027–2031)",
+        "years": "2026",
+        "place": { "es": "México", "en": "Mexico" }
+      },
+      {
+        "org": "SEP (PRODEP) · Universidad de Guadalajara",
+        "es": "Integrante del cuerpo académico UDG-CA-1138 «Desarrollo de Tecnologías en Ingeniería Óptica y Fotónica» (En Consolidación, 2024–2027)",
+        "en": "Member of PRODEP-recognized academic body UDG-CA-1138 'Optical and Photonic Engineering Technologies' (Consolidating, 2024–2027)",
+        "years": "2024–2027",
+        "place": { "es": "México", "en": "Mexico" }
+      },
+      {
+        "org": "SECIHTI",
         "es": "SNII · Candidata a Investigadora Nacional",
         "en": "National Researcher System · Candidate",
         "years": "2019–2023",
@@ -264,8 +278,8 @@ window.DATA = {
       "years": "2019 – actual",
       "yearsEn": "2019 – present",
       "detail": {
-        "es": "Profesora con Reconocimiento a Perfil Deseable PRODEP y miembro del SNII (2019–2023). Fundadora y coordinadora del Club de Ciencia y Tecnología Tlakakini del CUCEI. Imparte cursos de la carrera de Ingeniería Fotónica.",
-        "en": "Professor with PRODEP Desirable Profile recognition and member of the National Researcher System (2019–2023). Founder and coordinator of the CUCEI Tlakakini Science & Technology Club. Teaches courses in the Photonic Engineering program."
+        "es": "Profesora con Reconocimiento a Perfil Deseable PRODEP e Investigadora Nacional Nivel I del SNII (2027–2031). Integrante del cuerpo académico UDG-CA-1138 (En Consolidación). Fundadora y coordinadora del Club de Ciencia y Tecnología Tlakakini del CUCEI. Imparte cursos de la carrera de Ingeniería Fotónica.",
+        "en": "Professor with PRODEP Desirable Profile recognition and National Researcher Level I in the National Researcher System (2027–2031). Member of the PRODEP-recognized academic body UDG-CA-1138. Founder and coordinator of the CUCEI Tlakakini Science & Technology Club. Teaches courses in the Photonic Engineering program."
       },
       "courses": [
         { "es": "Óptica No Lineal", "en": "Nonlinear Optics", "n": 11 },
