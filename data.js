@@ -437,6 +437,15 @@ window.DATA = {
   ],
   "conferences": [
     {
+      "name": "Encuentro de Innovación Educativa INNOVA FORUM 2026 «Educación flexible y transformación digital» — Universidad de Guadalajara (UDG Virtual)",
+      "place": { "es": "Guadalajara, México", "en": "Guadalajara, Mexico" },
+      "when": "2026",
+      "date": "10–11 sep 2026",
+      "talks": [
+        "Cómics educativos generados con IA como estrategia didáctica en la Educación Superior"
+      ]
+    },
+    {
       "name": "LXIII Congreso Nacional de Física (SMF)",
       "place": { "es": "En línea", "en": "Online" },
       "when": "2020",
