@@ -714,6 +714,7 @@ window.DATA = {
     ]
   },
   "training": [
+    { "kind": { "es": "Curso", "en": "Course" }, "name": "Introducción a la tutoría institucional (PADES)", "org": "Universidad de Guadalajara", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Inteligencia Artificial centrada en el ser humano", "org": "Tecnológico de Monterrey (Coursera)", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Electrodynamics: Analysis of Electric Fields", "org": "KAIST (Coursera)", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Electrodynamics: An Introduction", "org": "KAIST (Coursera)", "years": "2026" },
