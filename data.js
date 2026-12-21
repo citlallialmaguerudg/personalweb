@@ -714,6 +714,7 @@ window.DATA = {
     ]
   },
   "training": [
+    { "kind": { "es": "Curso", "en": "Course" }, "name": "Inteligencia Artificial centrada en el ser humano", "org": "Tecnológico de Monterrey (Coursera)", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Electrodynamics: Analysis of Electric Fields", "org": "KAIST (Coursera)", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Electrodynamics: An Introduction", "org": "KAIST (Coursera)", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Inteligencia Artificial (IA): Interacciones y prompts", "org": "Universidad de Palermo (Coursera)", "years": "2026" },
