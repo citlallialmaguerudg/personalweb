@@ -723,6 +723,7 @@ window.DATA = {
     ]
   },
   "training": [
+    { "kind": { "es": "Curso", "en": "Course" }, "name": "IA: Ética en la Inteligencia Artificial Educativa", "org": "UNAM", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Introducción a la tutoría institucional (PADES)", "org": "Universidad de Guadalajara", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Inteligencia Artificial centrada en el ser humano", "org": "Tecnológico de Monterrey", "years": "2026" },
     { "kind": { "es": "Curso", "en": "Course" }, "name": "Electrodynamics: Analysis of Electric Fields", "org": "KAIST", "years": "2026" },
